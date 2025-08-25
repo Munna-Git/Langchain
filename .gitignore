@@ -1,0 +1,16 @@
+# Ignore Python’s temporary stuff
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environments
+venv/
+.venv/
+env/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore system junk files
+.DS_Store
+Thumbs.db
